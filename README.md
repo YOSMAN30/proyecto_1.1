@@ -239,4 +239,4 @@ Puedes importar una colección de pruebas en la carpeta /tests.
 - Agregar documentación con **Swagger** (`swagger-ui-express`)
 - Implementar validaciones con **Joi** o **express-validator**
 - Tests automáticos con **Jest** o **Supertest**
-- CI/CD con **GitHub Actions** o **Render**
+- CI/CD con **GitHub Actions** o **Render**# proyecto_1.1
